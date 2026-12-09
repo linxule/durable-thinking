@@ -252,7 +252,7 @@ npm run build           # Wrangler dry run
 npm run verify          # all checks above
 ```
 
-`src/ui/thought-process.html` is the App's source of truth; Wrangler imports it as a text module via the rule in `wrangler.jsonc`.
+`src/ui/thought-process.html` is the App's source of truth; the cf build imports it as a text module via `wrangler.config.ts`.
 
 ```text
 src/index.ts                 Worker routes, authentication boundary, MCP handler

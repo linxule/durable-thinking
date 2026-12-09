@@ -11,3 +11,4 @@ dist/
 *.log
 .claude/
 bun.lock
+.cloudflare/
