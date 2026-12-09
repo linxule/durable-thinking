@@ -27,7 +27,7 @@ npm run verify
 
 `npm run verify` is the required completion check. It validates the MCP App,
 server contract, Registry manifest and version alignment, TypeScript projects,
-tests, and a Wrangler dry build. Use narrower scripts while iterating, but run
+tests, and a Cloudflare CLI build. Use narrower scripts while iterating, but run
 the complete command before committing or releasing.
 
 Use `npm run dev` for local development and `npm run deploy` for an authorized
